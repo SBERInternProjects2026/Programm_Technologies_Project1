@@ -1,0 +1,9 @@
+{"text":"Нужна история авто по VIN и пробег", "label":"vehicle_data"}
+{"text":"Проверить машину и ДТП по номеру кузова", "label":"vehicle_data"}
+{"text":"Получить сведения о контрагенте по ИНН", "label":"company_check"}
+{"text":"Проверить регистрацию юридического лица", "label":"company_check"}
+{"text":"Получаю ошибку авторизации API при HTTP запросе", "label":"api_integration"}
+{"text":"Как отправить JSON в endpoint интеграции", "label":"api_integration"}
+{"text":"Где оплатить счет за подписку?", "label":"billing"}
+{"text":"Не могу скачать чек за платеж", "label":"billing"}
+{"text":"Привет, хочется поговорить о погоде", "label":"other"}
